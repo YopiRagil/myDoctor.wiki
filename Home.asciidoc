@@ -3,15 +3,12 @@ Pada aplikasi data dapat ditambahkan di dalam src/assets/data.js.
 Data sengaja dibuat dalam bentuk js hanya agar lebih memudahkan penulisan saja.
 Data dapat di tambah dengan format yang sama.
 
-Berikut adalah tampilan home, Specialist, Doctors dan Doctor Detail dari aplikasi myDoctor:
+Berikut adalah tampilan home:
 image::https://github.com/YopiRagil/myDoctor/blob/master/src/assets/home.jpg[home]
-image::https://github.com/YopiRagil/myDoctor/blob/master/src/assets/specialist.jpg[Specialist]
-image::https://github.com/YopiRagil/myDoctor/blob/master/src/assets/docters.jpg[Doctor List]
-image::https://github.com/YopiRagil/myDoctor/blob/master/src/assets/details.jpg[Doctor Details]
 
 Feature:
-- User dapat melihat list dokter dan specialisnya.
-- User dapat melihat list dokter by specialis atau search.
-- User dapat melihat detail dokter dan membuat appointment yang terlink ke WA.
+- User dapat melihat list dokter dan list specialisnya.
+- Terdapat banner yang bisa dugunakan untuk promo dll.
+
 
 

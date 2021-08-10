@@ -1,7 +1,7 @@
 Welcome to the myDoctor wiki!
 
 Berikut adalah tampilan Doctors List dari aplikasi myDoctor:
-![Specialist](https://github.com/YopiRagil/myDoctor/blob/master/src/assets/specialist.jpg)
+![Specialist](https://github.com/YopiRagil/myDoctor/blob/master/src/assets/docters.jpg)
 
 
 Feature:
